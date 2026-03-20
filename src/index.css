@@ -1,0 +1,16 @@
+ul li{
+    list-style-type: none;
+    
+}
+
+.video-container
+{
+    width: 100%;
+    height: 80vh;
+    background-color: aqua;
+    margin: auto;
+}
+
+.margin-top{
+    margin-top: 400px ;
+}
